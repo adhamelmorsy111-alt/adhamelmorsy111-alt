@@ -22,7 +22,7 @@ Interested in Cloud Infrastructure, DevOps, Linux Systems, and Automation.
 
 ## Selected Work
 
-### Server Health Check & Monitoring Automation
+### [Server Health Check & Monitoring Automation](https://github.com/adhamelmorsy111-alt/server_health_check)
 A Linux automation project built with Bash and SSH to monitor remote server health, collect system metrics, and generate execution logs.
 
 ## Current Focus
